@@ -1,0 +1,28 @@
+/* *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* .body{
+
+    display: flex;
+    justify-content: center;
+    }
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+} */
+
+.done{
+
+    background: blue;
+    color: white;
+} */
+
+.done {
+  background: blue;
+  color: white;
+}
